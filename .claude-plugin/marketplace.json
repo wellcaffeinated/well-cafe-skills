@@ -25,6 +25,12 @@
       "source": "youtube-transcript",
       "description": "Fetch YouTube video or channel transcripts and convert to markdown.",
       "version": "1.0.0"
+    },
+    {
+      "name": "newcomer-tutorial",
+      "source": "newcomer-tutorial",
+      "description": "A hands-on tutorial that teaches a newcomer how Claude Code works by using it with them.",
+      "version": "1.0.0"
     }
   ]
 }
