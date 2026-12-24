@@ -1,0 +1,17 @@
+{
+  "name": "newcomer-tutorial",
+  "version": "1.0.0",
+  "description": "A hands-on tutorial that teaches a newcomer how Claude Code works by using it with them.",
+  "author": {
+    "name": "wellcaffeinated",
+    "url": "https://github.com/wellcaffeinated"
+  },
+  "repository": "https://github.com/wellcaffeinated/well-cafe-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "tutorial",
+    "onboarding",
+    "beginner"
+  ]
+}

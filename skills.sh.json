@@ -24,6 +24,11 @@
       "title": "YouTube Transcript",
       "description": "Turn YouTube videos or whole channels into markdown transcripts.",
       "skills": ["youtube-transcript"]
+    },
+    {
+      "title": "Claude Code Tutorial",
+      "description": "Learn how Claude Code works by using it. Starts only when you type its command.",
+      "skills": ["claude-code-tutorial"]
     }
   ]
 }

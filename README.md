@@ -10,6 +10,7 @@ one copy of every skill.
 - **notebook** — work in an Obsidian vault: notes, bookmarks, projects, areas, capture and review.
 - **youtube-transcript** — turn YouTube videos or whole channels into markdown transcripts.
 - **coding-conventions** — language-specific coding style skills.
+- **newcomer-tutorial** — a hands-on introduction to Claude Code for newcomers.
 
 ## Skills Quickstart
 
@@ -44,6 +45,18 @@ Workflow to efficiently transcribe any youtube video (or a bunch of videos from 
 ```
 
 Language-specific coding conventions — naming, function design, guard clauses, dispatch tables, iteration, immutability, modules, logging, and TypeScript-specific patterns.
+
+### newcomer-tutorial
+
+```bash
+/plugin install newcomer-tutorial@well-cafe-skills
+```
+
+A ten-chapter tutorial for someone who has never used an agent. Claude teaches it at the keyboard, using the person's own machine and questions, and only reads until chapter 9. It starts only when you type its command, in a new, empty folder:
+
+```bash
+/claude-code-tutorial
+```
 
 ---
 
