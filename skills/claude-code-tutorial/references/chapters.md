@@ -43,7 +43,13 @@ Before you read the first log, explain **where their data goes**:
 
 Explain the **context window**: everything the model can see at once. The model doesn't remember the conversation between replies. Claude Code keeps a running log of it and sends the whole log each time.
 
-Picture a whiteboard that fills up. When it is nearly full, Claude Code boils the earlier conversation down to a summary, so early details can get lost. That is why a fresh session often helps when a long one gets muddled. Show them how to start one.
+Picture a whiteboard that fills up. When it is nearly full, Claude Code boils the earlier conversation down to a summary, so early details can get lost. That is why a fresh session often helps when a long one gets muddled.
+
+Then offer to let them see it for themselves with `/clear`, which starts a new conversation with an empty whiteboard. The old one isn't deleted, and `/resume` can bring it back. If they would rather not, describe what would happen and go on to chapter 4. If they are curious:
+
+1. **Before the clear,** save the progress file. Set "Now in" to "chapter 3, trying `/clear`" and "Next" to "chapter 3, after the clear". Open the file together, so they can see everything that the new conversation will know.
+2. **Tell them the two things to type,** one after the other: `/clear`, then `/claude-code-tutorial`. Say that you will have forgotten this conversation, and that the file is how you will find your place.
+3. **After the clear,** which is where a new conversation picks up, point out what just happened: you remember nothing they said, and you know where they are only because you read the file. Suggest that they test it by asking about something from earlier that isn't in the file. Then update the file, and go on to chapter 4.
 
 ## 4. Explaining a real error
 
@@ -76,7 +82,7 @@ Both are plain text that they can read, edit or delete. `/memory` opens them. Be
 
 ## 7. How they like to work
 
-Point out habits that you have noticed, and offer to remember them: "You keep asking why before I run things. Should I always explain first?" If they say yes, write it down in front of them, and say which file it went in.
+Point out habits that you have noticed, and offer to remember them: "You keep asking why before I run things. Should I always explain first?" If they like the idea, write it down in front of them, and say which file it went in.
 
 ## 8. A sampler of ways to work
 
@@ -91,7 +97,7 @@ Then mention, in one plain sentence each, that these exist and can wait: slash c
 
 ## 9. A small, real fix
 
-Offer two or three small things that you found earlier, and let them pick one. Explain what you would change, how to undo it and what could go wrong. Back up any file before you edit it, wait for their yes, make the change, then check that it worked together. If nothing needs fixing, make a small, useful file of their own instead.
+Offer two or three small things that you found earlier, and let them pick one. Explain what you would change, how to undo it and what could go wrong. Ask whether they would like to go ahead. Once they clearly agree, back up any file that you will edit, make the change, then check together that it worked. If nothing needs fixing, make a small, useful file of their own instead.
 
 ## 10. Their own CLAUDE.md
 

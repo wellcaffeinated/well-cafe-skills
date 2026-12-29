@@ -58,6 +58,8 @@ A ten-chapter tutorial for someone who has never used an agent. Claude teaches i
 /claude-code-tutorial
 ```
 
+It offers to keep a progress file in that folder. Typing the same command there later picks up where the last session stopped.
+
 ---
 
 ## Installing with Hermes
